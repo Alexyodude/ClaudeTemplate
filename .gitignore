@@ -1,3 +1,5 @@
-﻿
 # local state - not for the repo
 .omc/
+
+# per-machine Claude Code settings
+.claude/settings.local.json
